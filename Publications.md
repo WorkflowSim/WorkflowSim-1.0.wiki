@@ -1,4 +1,4 @@
-Workflow simulation is an active community and below we introduce some recent papers related to WorkflowSim. We welcome you join this community and contribute your work. 
+Workflow simulation is an active community and below we introduce some recent papers related to WorkflowSim. We welcome your contribution to this community. 
 
 ## Main Paper (If your work leverages WorkflowSim, please refer to this paper)
 
