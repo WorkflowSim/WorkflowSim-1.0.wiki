@@ -1,3 +1,5 @@
+Workflow simulation is an active community and below we introduce some recent papers related to WorkflowSim. We welcome you join this community and contribute your work. 
+
 ## Main Paper (If your work leverages WorkflowSim, please refer to this paper)
 
 [WorkflowSim: A Toolkit for Simulating Scientific Workflows in Distributed Environments](http://isi.edu/~wchen/papers/workflowsim.pdf), Weiwei Chen, Ewa Deelman, The 8th IEEE International Conference on eScience 2012 (eScience 2012), Chicago, Oct 8-12, 2012
@@ -12,7 +14,9 @@ Imbalance optimization in scientific workflows, Weiwei Chen,Ewa Deelman, and Riz
 
 [Source codes are in org.workflowsim.clustering.balancing]
 
-## Related Projects (Projects that extended WorkflowSim) 
+## Extended Projects  
 
 [A Broker-based Framework for Multi-Cloud Workflows](http://www.modaclouds.eu/events/workshops/multi-cloud-2013), Foued Jrad, Jie Tao and Achim Streit, 1st International Workshop on Multi-cloud Applications and Federated Clouds, In conjunction with 4th ACM/SPEC International Conference on Performance Engineering, 22 April 2013, Prague, Czech Republic
 
+## Related Projects (similar products in case you need more features)
+Guérout, Tom, et al. "Energy-aware simulation with DVFS." Simulation Modelling Practice and Theory (2013).
