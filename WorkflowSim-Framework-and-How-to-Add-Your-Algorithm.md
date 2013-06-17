@@ -19,18 +19,19 @@ For the first one, it is easy to add a new algorithm. Follow the steps below:
 
 If you take a look at MinMinScheduler.java, the key steps of implementing a scheduling is 
 
-`92            for (int j = 0; j < vmSize; j++) {
-93                CondorVM vm = (CondorVM) getVmList().get(j);
-94                if ((vm.getState() == WorkflowSimTags.VM_STATUS_IDLE)
-95                        && vm.getCurrentRequestedTotalMips() > firstIdleVm.getCurrentRequestedTotalMips()) 96{
-97                    firstIdleVm = vm;
-98
-99                }
-100            }
-101            firstIdleVm.setState(WorkflowSimTags.VM_STATUS_BUSY);
-102            minCloudlet.setVmId(firstIdleVm.getId());
-103            getScheduledList().add(minCloudlet);
-`
+`92            for (int j = 0; j < vmSize; j++) {`
+`93                CondorVM vm = (CondorVM) getVmList().get(j);`
+`94                if ((vm.getState() == WorkflowSimTags.VM_STATUS_IDLE)`
+`95                        && vm.getCurrentRequestedTotalMips() >firstIdleVm.getCurrentRequestedTotalMips())`
+`96{`
+`97                    firstIdleVm = vm;`
+`98`
+`99                }`
+`100            }`
+`101            firstIdleVm.setState(WorkflowSimTags.VM_STATUS_BUSY);`
+`102            minCloudlet.setVmId(firstIdleVm.getId());`
+`103            getScheduledList().add(minCloudlet);`
+
 You have at least three steps. First determine whether a VM is free (line 94) and set it to be busy (line 101). Second, set the VM id for a cloudlet (it is actually a job) (line 102). Third, add the cloudlet (line 103) to the getScheduledList() such that it will be submitted for execution. 
 
 2. In org.workflowsim.utils.Parameters.SCHMethod , add a new value to it, i.e. PSO_SCH
