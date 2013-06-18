@@ -37,7 +37,7 @@ You have at least three steps. First determine whether a VM is free (line 94) an
 
 Step 2. In org.workflowsim.utils.Parameters.SCHMethod , add a new value to it, i.e. PSO_SCH
 
-Step 3. In org.workflosim.WorkflowSimScheduler.getScheduler(), add a new case, for example
+Step 3. In org.workflosim.WorkflowScheduler.getScheduler(), add a new case, for example
 ```
 case PSO_SCH:
  scheduler = new PSOScheduler()
@@ -46,6 +46,25 @@ break;
 
 And then you when you run WorkflowSim, just set the scheduler.method = PSO_SCH in your config file. Then you are done. 
 
-The second type is for scheduling all tasks/jobs. I usually call it static scheduling algorithm because you set the mapping relation between VMs and jobs in the Workflow Planner and should not change in Workflow Scheduler. It usually happens when you have a genetic algorithm such as PSO. 
+The second type is for scheduling all tasks/jobs. I usually call it static scheduling algorithm or planning algorithm because you set the mapping relation between VMs and jobs in the Workflow Planner and should not change in Workflow Scheduler. It usually happens when you have a genetic algorithm such as PSO. In this  planning algorithm, you do not consider whether a VM is busy or not. During the runtime, if a VM allocated to the job is busy, the job will be queued until the VM gets free. 
 
+Similarly, we have three steps:
+Step 1. Create your own algorithm implementation under org.workflowsim.planner. similar to RandomPlanner.java. Assuming you call it PSOPlanner.java.
+
+If you take a look at RandomPlanner.java, the key steps of implementing a planning is 
+```
+63      task.setVmId(vm.getId());
+```
+Step 2. In org.workflowsim.utils.Parameters.PLNMethod , add a new value to it, i.e. PSO
+
+Step 3. In org.workflosim.WorkflowPlanner.getPlanner(), add a new case, for example
+```
+case PSO:
+ planner = new PSOPlanner()
+break;
+```
+Step 4. in your config file, 
+set planner.method = PSO
+(If you set the planner.method, your scheduler.method will be automatically set to STATIC_SCH such that it won't change your planning results during the runtime)
+That's all. 
 
