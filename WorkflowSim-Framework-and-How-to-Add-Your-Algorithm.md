@@ -46,7 +46,7 @@ break;
 
 And then you when you run WorkflowSim, just set the scheduler.method = PSO_SCH in your config file. Then you are done. 
 
-The second type is for scheduling all tasks/jobs. I usually call it static scheduling algorithm or planning algorithm because you set the mapping relation between VMs and jobs in the Workflow Planner and should not change in Workflow Scheduler. It usually happens when you have a genetic algorithm such as PSO. In this  planning algorithm, you do not consider whether a VM is busy or not. During the runtime, if a VM allocated to the job is busy, the job will be queued until the VM gets free. 
+The second type is for scheduling all tasks/jobs. I usually call it static scheduling algorithm or planning algorithm because you set the mapping relation between VMs and jobs in the Workflow Planner and should not change in Workflow Scheduler. It usually happens when you have a evolutionary algorithm such as PSO. In this  planning algorithm, you do not consider whether a VM is busy or not. During the runtime, if a VM allocated to the job is busy, the job will be queued until the VM gets free. 
 
 Similarly, we have three steps:
 Step 1. Create your own algorithm implementation under org.workflowsim.planner. similar to RandomPlanner.java. Assuming you call it PSOPlanner.java.
