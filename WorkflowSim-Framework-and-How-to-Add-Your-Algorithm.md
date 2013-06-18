@@ -36,6 +36,7 @@ If you take a look at MinMinScheduler.java, the key steps of implementing a sche
 You have at least three steps. First determine whether a VM is free (line 94) and set it to be busy (line 101). Second, set the VM id for a cloudlet (it is actually a job) (line 102). Third, add the cloudlet (line 103) to the getScheduledList() such that it will be submitted for execution. 
 
 Step 2. In org.workflowsim.utils.Parameters.SCHMethod , add a new value to it, i.e. PSO_SCH
+
 Step 3. In org.workflosim.WorkflowSimScheduler.getScheduler(), add a new case, for example
 ```
 case PSO_SCH:
