@@ -15,7 +15,7 @@ The second one is for scheduling all tasks/jobs. I usually call it static schedu
 
 For the first one, it is easy to add a new algorithm. Follow the steps below:
 
-1. Create your own algorithm implementation under org.workflowsim.scheduler. similar to MinMinScheduler.java. Assuming you call it PSOScheduler.java.
+Step 1. Create your own algorithm implementation under org.workflowsim.scheduler. similar to MinMinScheduler.java. Assuming you call it PSOScheduler.java.
 
 If you take a look at MinMinScheduler.java, the key steps of implementing a scheduling is 
 
@@ -35,9 +35,11 @@ If you take a look at MinMinScheduler.java, the key steps of implementing a sche
 ```
 You have at least three steps. First determine whether a VM is free (line 94) and set it to be busy (line 101). Second, set the VM id for a cloudlet (it is actually a job) (line 102). Third, add the cloudlet (line 103) to the getScheduledList() such that it will be submitted for execution. 
 
-2. In org.workflowsim.utils.Parameters.SCHMethod , add a new value to it, i.e. PSO_SCH
-3. In org.workflosim.WorkflowSimScheduler.getScheduler(), add a new case, for example
+Step 2. In org.workflowsim.utils.Parameters.SCHMethod , add a new value to it, i.e. PSO_SCH
+Step 3. In org.workflosim.WorkflowSimScheduler.getScheduler(), add a new case, for example
+```
 case PSO_SCH:
  scheduler = new PSOScheduler()
 break;
+```
 And then you when you run WorkflowSim, just set the scheduler.method = PSO_SCH in your config file. Then you are done. 
