@@ -11,7 +11,7 @@ Now we come back to the original question: how to add your own algorithm?
 
 There are two types of algorithms. The first one is for scheduling free jobs. I usually call it dynamic or runtime scheduling algorithm since it happens right before the execution of the jobs. Free means they are working at the Workflow Scheduler level and all of their parent jobs have completely successfully and thus you don't need to worry about the dependency issues at this level. 
 
-The second one is for scheduling all tasks/jobs. I usually call it static scheduling algorithm because you set the mapping relation between VMs and jobs in the Workflow Planner and should not change in Workflow Scheduler.  
+
 
 For the first one, it is easy to add a new algorithm. Follow the steps below:
 
@@ -43,4 +43,9 @@ case PSO_SCH:
  scheduler = new PSOScheduler()
 break;
 ```
+
 And then you when you run WorkflowSim, just set the scheduler.method = PSO_SCH in your config file. Then you are done. 
+
+The second type is for scheduling all tasks/jobs. I usually call it static scheduling algorithm because you set the mapping relation between VMs and jobs in the Workflow Planner and should not change in Workflow Scheduler. It usually happens when you have a genetic algorithm such as PSO. 
+
+
