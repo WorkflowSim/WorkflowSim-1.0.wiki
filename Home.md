@@ -12,6 +12,8 @@ Workflow simulation is an active community and below we introduce some recent pa
 
 Imbalance optimization in scientific workflows, Weiwei Chen,Ewa Deelman, and Rizos Sakellariou. Proceedings of the 27th international ACM conference on International conference on supercomputing. ACM, 2013.
 
+Balanced Task Clustering in Scientific Workflows, Weiwei Chen, Rafael Ferreira da Silva, Ewa Deelman, Rizos Sakellariou, the 9th IEEE International Conference on e-Science (eScience 2013), to appear, Beijing, China, Oct 23-25, 2013
+
 [Source codes are in org.workflowsim.clustering.balancing]
 
 ## Extended Projects  
