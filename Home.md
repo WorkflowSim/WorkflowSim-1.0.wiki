@@ -6,13 +6,13 @@ Workflow simulation is an active community and below we introduce some recent pa
 
 ## Theme Paper
 
-[Fault Tolerant Clustering in Scientific Workflows](http://dl.acm.org/citation.cfm?id=2359653), Weiwei Chen, Ewa Deelman, IEEE International Workshop on Scientific Workflows (SWF), in conjunction with 8th IEEE World Congress on Servicess, Honolulu, Hawaii, Jun 2012 [Download](http://isi.edu/~wchen/papers/ft-services12.pdf)[ACM](http://dl.acm.org/citation.cfm?id=2359653)
+Fault Tolerant Clustering in Scientific Workflows, Weiwei Chen, Ewa Deelman, IEEE International Workshop on Scientific Workflows (SWF), in conjunction with 8th IEEE World Congress on Servicess, Honolulu, Hawaii, Jun 2012 [Download](http://isi.edu/~wchen/papers/ft-services12.pdf), [ACM](http://dl.acm.org/citation.cfm?id=2359653), [IEEE](http://ieeexplore.ieee.org/xpl/articleDetails.jsp?reload=true&arnumber=6274026)
 
 [Source codes are in org.workflowsim.rebalancing and org.workflowsim.failure]
 
-[Imbalance optimization in scientific workflows], Weiwei Chen,Ewa Deelman, and Rizos Sakellariou. Proceedings of the 27th international ACM conference on International conference on supercomputing. ACM, 2013. [Download][ACM](http://dl.acm.org/citation.cfm?id=2467270)[IEEE]
+[Imbalance optimization in scientific workflows], Weiwei Chen,Ewa Deelman, and Rizos Sakellariou. Proceedings of the 27th international ACM conference on International conference on supercomputing. ACM, 2013. [Download](http://isi.edu/~wchen/papers/balancing-ics13.pdf), [ACM](http://dl.acm.org/citation.cfm?id=2467270)
 
-Balanced Task Clustering in Scientific Workflows, Weiwei Chen, Rafael Ferreira da Silva, Ewa Deelman, Rizos Sakellariou, the 9th IEEE International Conference on e-Science (eScience 2013), to appear, Beijing, China, Oct 23-25, 2013
+Balanced Task Clustering in Scientific Workflows, Weiwei Chen, Rafael Ferreira da Silva, Ewa Deelman, Rizos Sakellariou, the 9th IEEE International Conference on e-Science (eScience 2013), to appear, Beijing, China, Oct 23-25, 2013 [Download](http://isi.edu/~wchen/papers/balancing-escience13.pdf)
 
 [Source codes are in org.workflowsim.clustering.balancing]
 
