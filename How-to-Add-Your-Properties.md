@@ -5,8 +5,7 @@ If you have a new property to use in WorkflowSim and would like to configure it 
 
 
 `    private static long deadline;`
-
-    public static void init(..., long dl) {
+`    public static void init(..., long dl) {`
 
         ... //other parameters
 
