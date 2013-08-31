@@ -4,21 +4,21 @@ If you have a new property to use in WorkflowSim and would like to configure it 
 1. Assume we would like to add a deadline of a workflow and it's a long variable. In org.workflowsim.utils.Parameters.java, we add:
 
 
-_    private static long deadline;_
+    private static long deadline;
 
-    _public static void init(..., long dl) {_
+    public static void init(..., long dl) {
 
-        _... //other parameters_
+        ... //other parameters
 
-        _deadline = dl;_
+        deadline = dl;
 
-    _}_
+    }
 
-    _public static long getDeadline(){_
+    public static long getDeadline(){
 
-    	_return deadline;_
+    	return deadline;
 
-    _}_
+    }
 
 Because Parameters is a static object and in this way we can access deadline in any place. 
 
