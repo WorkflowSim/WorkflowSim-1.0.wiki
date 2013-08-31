@@ -1,4 +1,6 @@
 If you have a new property to use in WorkflowSim and would like to configure it in the configuration file, below we show the steps:
+
+
 1. Assume we would like to add a deadline of a workflow and it's a long variable. In org.workflowsim.utils.Parameters.java, we add:
     private static long deadline;
     public static void init(..., long dl) {
