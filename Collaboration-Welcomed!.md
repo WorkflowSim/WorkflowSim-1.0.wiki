@@ -1,0 +1,1 @@
+If you have interest to use or extend WorkflowSim, and find it difficult to use or lack of your feature, please let me know. We are happy to implement new features for you and you will do your experiments. Please contact by support@workflowsim.org
