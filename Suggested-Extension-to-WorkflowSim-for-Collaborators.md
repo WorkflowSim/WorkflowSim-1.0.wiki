@@ -17,4 +17,5 @@ http://www.cloudbus.org/papers/Cost-EffectiveProvisionCloud-WISE2012.pdf
 7. self healing/stealing algorithms. right now we have a centralized scheduler and you may change it to a distributed self healing/stealing algorithm so as to balance the load without a single node. http://charm.cs.illinois.edu/newPapers/12-11/main.pdf
 
 8. duplication based algorithm to achieve better runtime. Right now we submit one job to one node. Maybe we can submit the same job to multiple nodes.
-Feel free to do whatever you like. It is open source!
+
+Feel free to do whatever you like. It is open source! If you need help, just let us know. (support@workflowsim.org)
