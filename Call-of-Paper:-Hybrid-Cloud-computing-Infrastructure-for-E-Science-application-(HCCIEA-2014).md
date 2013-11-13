@@ -1,4 +1,7 @@
 CALL FOR PAPER: The 3rd International workshop on Hybrid Cloud computing Infrastructure for E-Science application
+
+https://sites.google.com/site/hcciea2014/
+
 Cloud Computing has becoming a scalable services consumption and delivery platform in the field of Services Computing. Cloud is a platform or infrastructure that allows execution of code in a managed and elastic way. We want to put the emphasis of scientific and technologies progress on cloud solutions and infrastructures. In particular concerning research activities on scalability, adaptability using effective scheduling for the virtualization.
 
 HCCIEA workshop aims to promote research and development activities focused on E-science applications using distributed computing infrastructure, such as Grid, Cloud Computing, and Hybrid System. With the rapid emergence of software systems and their applicability, the great deal of data are growing exponentially due to requirements more and more complex. Existing computing infrastructure, software system designs, and use cases must take into account the enormity in volume of requests, size of data and computing load. 
@@ -28,7 +31,6 @@ HPC in the Cloud
 Database in the Cloud
 Jobs and resources scheduling
 
-Download Call for Paper here.
 Important Dates
 
 Submission Deadline: January 15, 2014 
