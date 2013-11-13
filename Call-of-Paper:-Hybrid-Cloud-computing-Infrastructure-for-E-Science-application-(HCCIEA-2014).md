@@ -10,25 +10,45 @@ A complementary goal is to identify the open issues and the challenges to fix th
 HCCIEA 2014 will be co-located with "The 8th International Conference on Complex, Intelligent, and Software Intensive Systems (CISIS-2014)".
 
 The workshop has the following topics (but are not limited to):
+
 Hybrid/Cloud infrastructure for E-science application
+
 Virtual grid in Cloud
+
 Cloud Reliability
+
 Cloud Serviceability and Architecture
+
 Architectural Models for scaling of applications
+
 Elastic Computing
+
 Secure Cloud Computing
+
 Cloud Management
+
 Novel cloud programming models
+
 Federation of Infrastructures
+
 Iaas-PaaS for Scientific applications
+
 Distributed architecture
+
 Private and Public Cloud
+
 Big Data
+
 Distributed Database
+
 Cloud Computing 
+
 Cloud Applications
+
 HPC in the Cloud
+
 Database in the Cloud
+
 Jobs and resources scheduling
 
 Important Dates
