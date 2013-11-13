@@ -34,7 +34,11 @@ Jobs and resources scheduling
 Important Dates
 
 Submission Deadline: January 15, 2014 
+
 Authors Notification: February 15, 2014
+
 Author Registration: March 5, 2014
+
 Final Manuscript: March 5, 2014
+
 Conference Dates: July 2-4, 2014
