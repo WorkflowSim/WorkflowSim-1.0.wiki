@@ -18,7 +18,7 @@ Imbalance optimization in scientific workflows, Weiwei Chen,Ewa Deelman, and Riz
 
 [A Broker-based Framework for Multi-Cloud Workflows](http://www.modaclouds.eu/events/workshops/multi-cloud-2013), Foued Jrad, Jie Tao and Achim Streit, 1st International Workshop on Multi-cloud Applications and Federated Clouds, In conjunction with 4th ACM/SPEC International Conference on Performance Engineering, 22 April 2013, Prague, Czech Republic
 
-[Um Algoritmo de Escalonamento para Redução do Consumo de Energia em Computação em Nuvem] (http://www.isi.edu/~wchen/papers/monografia_preliminar.pdf)  Pedro Paulo Vezzá Campos, Universidade de São Paulo
+[Um Algoritmo de Escalonamento para Redução do Consumo de Energia em Computação em Nuvem] (http://www.isi.edu/~wchen/papers/monografia_preliminar.pdf)  Pedro Paulo Vezzá Campos, Universidade de São Paulo ( A energy aware extension to WorkflowSim)
 
 [Performance Evaluation of Cost-Time Based Workflow Scheduling Algorithms in Cloud Computing](http://www.isi.edu/~wchen/papers/pooja.pdf), Pooja, Naveen Kumari, International Journal of Advanced Research in Computer Science and Software Engineering, Volume 3, Issue 9, September 2013
 
