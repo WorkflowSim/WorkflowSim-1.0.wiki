@@ -25,7 +25,7 @@ Imbalance optimization in scientific workflows, Weiwei Chen,Ewa Deelman, and Riz
 
 [Performance Evaluation of Cost-Time Based Workflow Scheduling Algorithms in Cloud Computing](http://www.isi.edu/~wchen/papers/pooja.pdf), Pooja, Naveen Kumari, International Journal of Advanced Research in Computer Science and Software Engineering, Volume 3, Issue 9, September 2013
 
-[Monitoring the Performance Analysis Of Executing Workflow applications with different resource types in a cloud environment](http://www.isi.edu/~wchen/papers/soma.pdf), Soma Prathibha, 1st International Symposium on Big Data and Cloud Computing Challenges(ISBCC-2014), March 27-28, 2014, VIT University, Chennai, India
+[Monitoring the Performance Analysis Of Executing Workflow applications with different resource types in a cloud environment](http://www.isi.edu/~wchen/papers/soma.pdf), D.A.Prathibha,Dr.B.Latha and Dr. G.Sumathi, 1st International Symposium on Big Data and Cloud Computing Challenges (ISBCC-2014), March 27-28, 2014, VIT University, Chennai, India
 
 ## Related Projects (similar products in case you need more features)
 Guérout, Tom, et al. "Energy-aware simulation with DVFS." Simulation Modelling Practice and Theory (2013).
