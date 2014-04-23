@@ -18,9 +18,11 @@ Imbalance optimization in scientific workflows, Weiwei Chen,Ewa Deelman, and Riz
 
 [A Broker-based Framework for Multi-Cloud Workflows](http://www.modaclouds.eu/events/workshops/multi-cloud-2013), Foued Jrad, Jie Tao and Achim Streit, 1st International Workshop on Multi-cloud Applications and Federated Clouds, In conjunction with 4th ACM/SPEC International Conference on Performance Engineering, 22 April 2013, Prague, Czech Republic
 
-[Um Algoritmo de Escalonamento para Redução do Consumo de Energia em Computação em Nuvem] (http://www.isi.edu/~wchen/papers/monografia_preliminar.pdf)  Pedro Paulo Vezzá Campos, Universidade de São Paulo ( A energy aware extension to WorkflowSim)
+[Um Algoritmo de Escalonamento para Redução do Consumo de Energia em Computação em Nuvem] (http://www.isi.edu/~wchen/papers/monografia_preliminar.pdf)  Pedro Paulo Vezzá Campos, Universidade de São Paulo ( A energy aware extension to WorkflowSim: A Scheduling Algorithm for Reduction of Energy Consumption in cloud computing)
 
 [Performance Evaluation of Cost-Time Based Workflow Scheduling Algorithms in Cloud Computing](http://www.isi.edu/~wchen/papers/pooja.pdf), Pooja, Naveen Kumari, International Journal of Advanced Research in Computer Science and Software Engineering, Volume 3, Issue 9, September 2013
+
+[Monitoring the Performance Analysis Of Executing Workflow applications with different resource types in a cloud environment], Soma Prathibha, 1st International Symposium on Big Data and Cloud Computing Challenges(ISBCC-2014), March 27-28, 2014, VIT University, Chennai, India
 
 ## Related Projects (similar products in case you need more features)
 Guérout, Tom, et al. "Energy-aware simulation with DVFS." Simulation Modelling Practice and Theory (2013).
