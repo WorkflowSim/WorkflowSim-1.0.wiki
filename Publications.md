@@ -20,6 +20,9 @@ Imbalance optimization in scientific workflows, Weiwei Chen,Ewa Deelman, and Riz
 
 [Um Algoritmo de Escalonamento para Redução do Consumo de Energia em Computação em Nuvem] (http://www.isi.edu/~wchen/papers/monografia_preliminar.pdf)  Pedro Paulo Vezzá Campos, Universidade de São Paulo ( A energy aware extension to WorkflowSim: A Scheduling Algorithm for Reduction of Energy Consumption in cloud computing)
 
+[Algoritmos para economia de energia no escalonamento de workflows em nuvens computacionais](http://www.sbrc2014.ufsc.br/?pg=trilha&id=0) Elaine Watanabe, Pedro Paulo Vezzá Campos, Kelly Braghetto, Daniel Batista, 32nd Brazilian Symposium on Computer Networks and Distributed Systems, Florianopolis - Brazil, May 5-9, 2014
+
+
 [Performance Evaluation of Cost-Time Based Workflow Scheduling Algorithms in Cloud Computing](http://www.isi.edu/~wchen/papers/pooja.pdf), Pooja, Naveen Kumari, International Journal of Advanced Research in Computer Science and Software Engineering, Volume 3, Issue 9, September 2013
 
 [Monitoring the Performance Analysis Of Executing Workflow applications with different resource types in a cloud environment](http://www.isi.edu/~wchen/papers/soma.pdf), Soma Prathibha, 1st International Symposium on Big Data and Cloud Computing Challenges(ISBCC-2014), March 27-28, 2014, VIT University, Chennai, India
