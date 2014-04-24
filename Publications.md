@@ -28,4 +28,5 @@ Imbalance optimization in scientific workflows, Weiwei Chen,Ewa Deelman, and Riz
 [Monitoring the Performance Analysis Of Executing Workflow applications with different resource types in a cloud environment](http://www.isi.edu/~wchen/papers/soma.pdf), D.A.Prathibha,Dr.B.Latha and Dr. G.Sumathi, 1st International Symposium on Big Data and Cloud Computing Challenges (ISBCC-2014), March 27-28, 2014, VIT University, Chennai, India
 
 ## Related Projects (similar products in case you need more features)
-Guérout, Tom, et al. "Energy-aware simulation with DVFS." Simulation Modelling Practice and Theory (2013).
+Energy-aware simulation with DVFS, Guérout, Tom, et al., Simulation Modelling Practice and Theory (2013).
+[FutureGrid - a reconfigurable testbed for Cloud, HPC and Grid Computing](http://isi.edu/~wchen/papers/sitka-chapter.pdf) Geoffrey C. Fox, Gregor von Laszewski, Javier Diaz, Kate Keahey, Jose Fortes, Renato Figueiredo, Shava Smallen, Warren Smith, and Andrew Grimshaw, Chapter in "Contemporary High Performance Computing: From Petascale toward Exascale", editor Jeff Vetter, April 23, 2013 by Chapman and Hall/CRC
