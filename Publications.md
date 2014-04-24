@@ -31,3 +31,6 @@ Imbalance optimization in scientific workflows, Weiwei Chen,Ewa Deelman, and Riz
 Energy-aware simulation with DVFS, Guérout, Tom, et al., Simulation Modelling Practice and Theory (2013).
 
 [FutureGrid - a reconfigurable testbed for Cloud, HPC and Grid Computing](http://isi.edu/~wchen/papers/sitka-chapter.pdf) Geoffrey C. Fox, Gregor von Laszewski, Javier Diaz, Kate Keahey, Jose Fortes, Renato Figueiredo, Shava Smallen, Warren Smith, and Andrew Grimshaw, Chapter in "Contemporary High Performance Computing: From Petascale toward Exascale", editor Jeff Vetter, April 23, 2013 by Chapman and Hall/CRC
+
+[Functional Representations of Scientific Workflows](http://isi.edu/~wchen/papers/computerscience-1-1001.pdf) Noe Lopez-Benitez, JSM Computer Science and Engineering 1(1): 1001 
+
