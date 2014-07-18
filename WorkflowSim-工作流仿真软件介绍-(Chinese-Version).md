@@ -25,7 +25,7 @@ https://confluence.pegasus.isi.edu/display/pegasus/WorkflowGenerator
 1. 基于价格的调度算法，CloudSim本身已经实现了每个task的cost，但是WorkflowSim还没有合适的调度算法。
 2. 动态资源调度算法。WorkflowSim目前还是静态的把计算节点建立好然后运行工作流。
 3. 多数据中心支持。目前只测试了单数据中心支持。
-4. 数据日志支持，讲已有的工作流管理系统的log转换成为trace从而可以在WorkflowSim里边仿真。目前只测试过Pegasus。
-5. 可靠调度算法，在仿真Failure的情况下调度算法应该如何变得更鲁棒？目前failure的生成已经开发完成，但是相应的算法还没有。
+4. 数据日志支持，将已有的工作流管理系统的log转换成为trace从而可以在WorkflowSim里边仿真。目前只测试过Pegasus。
+5. 可靠的调度算法，在仿真Failure的情况下调度算法应该如何变得更鲁棒？目前failure的生成已经开发完成，但是相应的算法还没有。
 6. 自适应算法或者分布式算法。目前仅有一个中心调度算法，分布式算法也可以在WorkflowSim上面实现。
 7. 基于duplication的算法。在计算节点有余的时候，可以自动复制一部分任务到空闲的计算节点上。
