@@ -21,7 +21,7 @@ WorkflowSim在config/dax文件夹下面已经提供了很多DAX文件可供仿�
 同时我们还提供WorkflowGenerator可以生成你所需要的任何工作流DAX文件
 https://confluence.pegasus.isi.edu/display/pegasus/WorkflowGenerator
 
-如果对WorkflowSim感兴趣并且想进一步开发功能，可建议（但不限于）研究以下方面
+如果对WorkflowSim感兴趣并且想进一步开发功能，可建议（但不限于）研究以下方面：
 1. 基于价格的调度算法，CloudSim本身已经实现了每个task的cost，但是WorkflowSim还没有合适的调度算法。
 2. 动态资源调度算法。WorkflowSim目前还是静态的把计算节点建立好然后运行工作流。
 3. 多数据中心支持。目前只测试了单数据中心支持。
