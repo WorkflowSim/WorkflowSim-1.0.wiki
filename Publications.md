@@ -26,6 +26,8 @@ Imbalance optimization in scientific workflows, Weiwei Chen,Ewa Deelman, and Riz
 
 [Algoritmos para economia de energia no escalonamento de workflows em nuvens computacionais](http://www.sbrc2014.ufsc.br/?pg=trilha&id=0) Elaine Watanabe, Pedro Paulo Vezzá Campos, Kelly Braghetto, Daniel Batista, 32nd Brazilian Symposium on Computer Networks and Distributed Systems, Florianopolis - Brazil, May 5-9, 2014
 
+[A Performance Model to Estimate Execution Time of Scientific Workflows on the Cloud]
+(http://conferences.computer.org/works/2014/papers/7067a011.pdf) Ilia Pietri, Gideon Juve, Ewa Deelman, Rizos Sakellariou, 2014 9th Workshop on Workflows in Support of Large-Scale Science, New Orleans, LA, Nov 16, 2014
 
 [Performance Evaluation of Cost-Time Based Workflow Scheduling Algorithms in Cloud Computing](http://www.isi.edu/~wchen/papers/pooja.pdf), Pooja, Naveen Kumari, International Journal of Advanced Research in Computer Science and Software Engineering, Volume 3, Issue 9, September 2013
 
