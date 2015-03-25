@@ -1,0 +1,1 @@
+To utilize some critical features from Java 8, we have decided to migrate our WorkflowSim project to Java 8. You might need to download the most recent java version from Oracle. 
