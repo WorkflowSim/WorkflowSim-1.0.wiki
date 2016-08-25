@@ -2,7 +2,7 @@ Workflow simulation is an active community and below we introduce some recent pa
 
 ## Main Paper (If your work uses WorkflowSim, please refer to this paper)
 
-**WorkflowSim: A Toolkit for Simulating Scientific Workflows in Distributed Environments**, Weiwei Chen, Ewa Deelman, The 8th IEEE International Conference on eScience 2012 (eScience 2012), Chicago, Oct 8-12, 2012 [Download](http://isi.edu/~wchen/papers/workflowsim.pdf), [IEEE](http://ieeexplore.ieee.org/xpl/login.jsp?tp=&arnumber=6404430&url=http%3A%2F%2Fieeexplore.ieee.org%2Fxpls%2Fabs_all.jsp%3Farnumber%3D6404430)
+**WorkflowSim: A Toolkit for Simulating Scientific Workflows in Distributed Environments**, Weiwei Chen, Ewa Deelman, The 8th IEEE International Conference on eScience 2012 (eScience 2012), Chicago, Oct 8-12, 2012 [Download](http://isi.edu/~wchen/papers/workflowsim.pdf), [IEEE](http://ieeexplore.ieee.org/document/6404430/)
 
 ## Theme Paper
 
