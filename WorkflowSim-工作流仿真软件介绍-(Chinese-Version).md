@@ -11,7 +11,7 @@ WorkflowSim是由南加州大学(University of Southern California)的Pegasus WM
 
 其行为最为接近Pegasus工作流管理系统。
 
-WorkflowSim是一套开源软件，所有源代码和介绍都可以在http://www.github.com/WorkflowSim/找到，使用目前流行的Git做软件版本控制。
+WorkflowSim是一套开源软件，所有源代码和介绍都可以在http://www.github.com/WorkflowSim/ 找到，使用目前流行的Git做软件版本控制。
 
 使用非常简单，下载完源代码之后，只需要在任何一个WorkflowSim example里边选择所需要的dax 文档，并且修改里边的daxPath变量，即可运行。
 比如选择“WorkflowSim-1.0/examples/org/workflowsim/examples/WorkflowSimBasicExample1.java”这个例子，将里边的daxPath改成在你当前环境下的文件路径即可。比如如果你下载到了。
